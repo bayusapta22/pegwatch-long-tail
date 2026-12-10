@@ -1,0 +1,456 @@
+{
+  "project": "PegWatch",
+  "track": "Long Tail \u2014 AI Agents (Superteam Earn)",
+  "scanned_at": "2026-12-10T16:49:46.526298Z",
+  "coingecko_base": "https://api.coingecko.com/api/v3",
+  "coingecko_key_present": false,
+  "sources": {
+    "reference": "GET /rwas/markets",
+    "issuers": "GET /coins/markets?category=tokenized-stock",
+    "mint_resolution": "GET /coins/{id} (detail_platforms.solana)",
+    "onchain": "GET /onchain/networks/solana/tokens/{mint} (key-required)"
+  },
+  "assets": [
+    {
+      "asset": "Apple",
+      "symbol": "AAPL",
+      "rwa_id": "apple",
+      "reference_price_usd": 345.12,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "apple-xstock",
+          "symbol": "aaplx",
+          "price_usd": 345.51,
+          "volume_24h": 5511126,
+          "market_cap_usd": 12573966,
+          "premium_pct": 0.113,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.0,
+      "solana_mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Tesla",
+      "symbol": "TSLA",
+      "rwa_id": "tesla",
+      "reference_price_usd": 350.74,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "tesla-xstock",
+          "symbol": "tslax",
+          "price_usd": 350.8,
+          "volume_24h": 8032875,
+          "market_cap_usd": 56217000,
+          "premium_pct": 0.0171,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "tesla-ondo-tokenized-stock",
+          "symbol": "tslaon",
+          "price_usd": 350.77,
+          "volume_24h": 4899768,
+          "market_cap_usd": 24980299,
+          "premium_pct": 0.0086,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "tesla-bstocks-tokenized-stock",
+          "symbol": "tslab",
+          "price_usd": 350.75,
+          "volume_24h": 9983611,
+          "market_cap_usd": 16989617,
+          "premium_pct": 0.0029,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.0143,
+      "solana_mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Nvidia",
+      "symbol": "NVDA",
+      "rwa_id": "nvidia",
+      "reference_price_usd": 127.09,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "nvidia-xstock",
+          "symbol": "nvdax",
+          "price_usd": 127.32,
+          "volume_24h": 21431018,
+          "market_cap_usd": 122887899,
+          "premium_pct": 0.181,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "nvidia-ondo-tokenized-stock",
+          "symbol": "nvdaon",
+          "price_usd": 127.29,
+          "volume_24h": 6587973,
+          "market_cap_usd": 31852414,
+          "premium_pct": 0.1574,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "nvidia-bstocks",
+          "symbol": "nvdab",
+          "price_usd": 127.06,
+          "volume_24h": 135074663,
+          "market_cap_usd": 199526336,
+          "premium_pct": -0.0236,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.2046,
+      "solana_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Microsoft",
+      "symbol": "MSFT",
+      "rwa_id": "microsoft",
+      "reference_price_usd": 449.24,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "microsoft-xstock",
+          "symbol": "msftx",
+          "price_usd": 450.39,
+          "volume_24h": 580006,
+          "market_cap_usd": 6877119,
+          "premium_pct": 0.256,
+          "grade": "WATCH",
+          "flags": [
+            "premium"
+          ],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "microsoft-ondo-tokenized-stock",
+          "symbol": "msfton",
+          "price_usd": 449.68,
+          "volume_24h": 1191673,
+          "market_cap_usd": 5840715,
+          "premium_pct": 0.0979,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "microsoft-bstocks-tokenized-stock",
+          "symbol": "msftb",
+          "price_usd": 449.48,
+          "volume_24h": 888979,
+          "market_cap_usd": 2821989,
+          "premium_pct": 0.0534,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.2026,
+      "solana_mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "WATCH",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Amazon",
+      "symbol": "AMZN",
+      "rwa_id": "amazon",
+      "reference_price_usd": 251.6,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "amazon-xstock",
+          "symbol": "amznx",
+          "price_usd": 251.79,
+          "volume_24h": 2976332,
+          "market_cap_usd": 9689812,
+          "premium_pct": 0.0755,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.0,
+      "solana_mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Alphabet (Class A)",
+      "symbol": "GOOGL",
+      "rwa_id": "alphabet-class-a",
+      "reference_price_usd": 274.17,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "alphabet-xstock",
+          "symbol": "googlx",
+          "price_usd": 274.73,
+          "volume_24h": 7669525,
+          "market_cap_usd": 63088605,
+          "premium_pct": 0.2043,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.0,
+      "solana_mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Meta Platforms",
+      "symbol": "META",
+      "rwa_id": "meta-platforms",
+      "reference_price_usd": 650.84,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "meta-xstock",
+          "symbol": "metax",
+          "price_usd": 653.21,
+          "volume_24h": 2829348,
+          "market_cap_usd": 9023724,
+          "premium_pct": 0.3641,
+          "grade": "WATCH",
+          "flags": [
+            "premium"
+          ],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "meta-platforms-ondo-tokenized-stock",
+          "symbol": "metaon",
+          "price_usd": 651.31,
+          "volume_24h": 1645036,
+          "market_cap_usd": 8872661,
+          "premium_pct": 0.0722,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "meta-coinbase-tokenized-stock",
+          "symbol": "metac",
+          "price_usd": 650.74,
+          "volume_24h": 15044028,
+          "market_cap_usd": 6023514,
+          "premium_pct": -0.0154,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.3795,
+      "solana_mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "WATCH",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "Circle",
+      "symbol": "CRCL",
+      "rwa_id": "circle-internet-group",
+      "reference_price_usd": 47.11,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "circle-xstock",
+          "symbol": "crclx",
+          "price_usd": 47.1,
+          "volume_24h": 6399767,
+          "market_cap_usd": 104440586,
+          "premium_pct": -0.0212,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "circle-internet-group-bstock",
+          "symbol": "crclb",
+          "price_usd": 47.14,
+          "volume_24h": 16099600,
+          "market_cap_usd": 117283645,
+          "premium_pct": 0.0637,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "circle-internet-group-ondo-tokenized-stock",
+          "symbol": "crclon",
+          "price_usd": 47.08,
+          "volume_24h": 927964,
+          "market_cap_usd": 62151861,
+          "premium_pct": -0.0637,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.1274,
+      "solana_mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "MicroStrategy",
+      "symbol": "MSTR",
+      "rwa_id": "microstrategy",
+      "reference_price_usd": 64.98,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "microstrategy-xstock",
+          "symbol": "mstrx",
+          "price_usd": 64.98,
+          "volume_24h": 2599565,
+          "market_cap_usd": 82196981,
+          "premium_pct": 0.0,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "strategy-tokenized-bstocks",
+          "symbol": "mstrb",
+          "price_usd": 65.03,
+          "volume_24h": 19054026,
+          "market_cap_usd": 23757011,
+          "premium_pct": 0.0769,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.0769,
+      "solana_mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "asset": "SpaceX",
+      "symbol": "SPCX",
+      "rwa_id": "spacex",
+      "reference_price_usd": 138.74,
+      "reference_source": "rwas/markets",
+      "issuers": [
+        {
+          "coin_id": "spacex-xstocks",
+          "symbol": "spcxx",
+          "price_usd": 138.69,
+          "volume_24h": 9703889,
+          "market_cap_usd": 82342997,
+          "premium_pct": -0.036,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "spacex-ondo-tokenized-stock",
+          "symbol": "spcxon",
+          "price_usd": 138.9,
+          "volume_24h": 1984758,
+          "market_cap_usd": 18063614,
+          "premium_pct": 0.1153,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        },
+        {
+          "coin_id": "spacex-bstocks-tokenized-stock",
+          "symbol": "spcxb",
+          "price_usd": 138.74,
+          "volume_24h": 35502940,
+          "market_cap_usd": 128003484,
+          "premium_pct": 0.0,
+          "grade": "NORMAL",
+          "flags": [],
+          "source": "coins/markets?category=tokenized-stock"
+        }
+      ],
+      "cross_issuer_spread_pct": 0.1514,
+      "solana_mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "solana_mint_verified": true,
+      "onchain": null,
+      "onchain_note": "Onchain depth unavailable without a CoinGecko API key (set COINGECKO_API_KEY) \u2014 premium is computed from keyless endpoints.",
+      "grade": "NORMAL",
+      "status": "ok",
+      "note": ""
+    }
+  ],
+  "summary": {
+    "assets_scanned": 10,
+    "alerts": 0,
+    "watch": 2,
+    "normal": 8,
+    "unavailable": 0
+  },
+  "paper_ledger": {
+    "opened": [],
+    "closed": [],
+    "open_count": 0,
+    "closed_count": 0,
+    "total_closed_paper_pnl_usd": 0
+  }
+}

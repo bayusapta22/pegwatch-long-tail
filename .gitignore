@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+data/scans/
+data/decisions.jsonl
+data/paper_ledger.json
+data/latest_scan.json
+data/briefing.md
+data/dashboard.html
+!data/sample_scan_*.json
+!data/decisions.sample.jsonl
+.venv/
