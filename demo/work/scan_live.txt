@@ -1,0 +1,34 @@
+PegWatch scan — 2026-12-10T17:03:10.025884Z (UTC)
+CoinGecko base: https://api.coingecko.com/api/v3  key: no (keyless mode)
+Asset                         Ref Issuer                                      Price   Premium  Grade
+--------------------------------------------------------------------------------------------------------------
+Apple                     $344.55 apple-xstock                           $   344.91    +0.10%  NORMAL
+Tesla                     $351.30 tesla-xstock                           $   351.57    +0.08%  NORMAL
+Tesla                     $351.30 tesla-ondo-tokenized-stock             $   351.11    -0.05%  NORMAL
+Tesla                     $351.30 tesla-bstocks-tokenized-stock          $   351.17    -0.04%  NORMAL
+Nvidia                    $127.16 nvidia-xstock                          $   127.07    -0.07%  NORMAL
+Nvidia                    $127.16 nvidia-ondo-tokenized-stock            $   127.26    +0.08%  NORMAL
+Nvidia                    $127.16 nvidia-bstocks                         $   127.26    +0.08%  NORMAL
+Microsoft                 $448.63 microsoft-xstock                       $   449.05    +0.09%  NORMAL
+Microsoft                 $448.63 microsoft-ondo-tokenized-stock         $   449.30    +0.15%  NORMAL
+Microsoft                 $448.63 microsoft-bstocks-tokenized-stock      $   448.84    +0.05%  NORMAL
+Amazon                    $251.91 amazon-xstock                          $   251.88    -0.01%  NORMAL
+Alphabet (Class A)        $274.07 alphabet-xstock                        $   274.52    +0.16%  NORMAL
+Meta Platforms            $650.31 meta-xstock                            $   652.57    +0.35%  WATCH
+Meta Platforms            $650.31 meta-platforms-ondo-tokenized-stock    $   650.75    +0.07%  NORMAL
+Meta Platforms            $650.31 meta-coinbase-tokenized-stock          $   649.58    -0.11%  NORMAL
+Circle                     $47.37 circle-xstock                          $    47.32    -0.11%  NORMAL
+Circle                     $47.37 circle-internet-group-bstock           $    47.42    +0.11%  NORMAL
+Circle                     $47.37 circle-internet-group-ondo-tokenized-stock $    47.31    -0.13%  NORMAL
+MicroStrategy              $65.12 microstrategy-xstock                   $    65.03    -0.14%  NORMAL
+MicroStrategy              $65.12 strategy-tokenized-bstocks             $    65.24    +0.18%  NORMAL
+SpaceX                    $139.34 spacex-xstocks                         $   139.38    +0.03%  NORMAL
+SpaceX                    $139.34 spacex-ondo-tokenized-stock            $   139.35    +0.01%  NORMAL
+SpaceX                    $139.34 spacex-bstocks-tokenized-stock         $   139.46    +0.09%  NORMAL
+--------------------------------------------------------------------------------------------------------------
+Assets: 10  alerts: 0  watch: 1  normal: 9  unavailable: 0
+Paper ledger — open: 0  closed: 0  total closed paper P&L: $0.00 (US$1,000 notional, paper only)
+
+Wrote: /home/hatch/workspace/superteam/long-tail/data/scans/2026-12-10T17-03-10-025884Z.json
+Briefing: /home/hatch/workspace/superteam/long-tail/data/briefing.md
+Dashboard: /home/hatch/workspace/superteam/long-tail/data/dashboard.html

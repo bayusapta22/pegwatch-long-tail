@@ -1,0 +1,18 @@
+test_alert_band (test_agent.TestGrading.test_alert_band) ... ok
+test_discount_flag (test_agent.TestGrading.test_discount_flag) ... ok
+test_normal (test_agent.TestGrading.test_normal) ... ok
+test_peg_break (test_agent.TestGrading.test_peg_break) ... ok
+test_thin_liquidity_caps_grade (test_agent.TestGrading.test_thin_liquidity_caps_grade) ... ok
+test_watch_band (test_agent.TestGrading.test_watch_band) ... ok
+test_worst_grade (test_agent.TestGrading.test_worst_grade) ... ok
+test_no_duplicate_open_windows (test_agent.TestPaperLedger.test_no_duplicate_open_windows) ... ok
+test_single_scan_opens_but_never_closes_profit (test_agent.TestPaperLedger.test_single_scan_opens_but_never_closes_profit) ... ok
+test_window_closes_when_premium_reverts (test_agent.TestPaperLedger.test_window_closes_when_premium_reverts) ... ok
+test_premium_negative (test_agent.TestPremiumMath.test_premium_negative) ... ok
+test_premium_positive (test_agent.TestPremiumMath.test_premium_positive) ... ok
+test_premium_zero (test_agent.TestPremiumMath.test_premium_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+OK

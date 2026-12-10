@@ -78,10 +78,10 @@ Solana mints verified: AAPLx `XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp`, TSLA
 
 ## 4. What is NOT done yet
 
-- [ ] **Bayu: claim free Analyst CoinGecko API key** via https://tally.so/r/4arjxO **before 13 Dec 06:59 WIB** (form closes 12 Dec 23:59 UTC). Without it, onchain depth (liquidity/FDV/top pools, token info) stays unavailable — the agent still works keyless, but the demo is stronger with the key. Put the key in `.env` as `COINGECKO_API_KEY=...` — never commit it.
-- [ ] **Bayu: push this repo to GitHub** `bayusapta22/pegwatch-long-tail` (public). Instructions in README § "Push to GitHub". Do NOT push yet — main agent to confirm repo name first.
-- [ ] **Demo video ≤ 3 minutes** (YouTube/Loom/X) — needs a screen recording of the dashboard + a live scan. Not yet recorded.
-- [ ] **Bayu: Superteam Earn account** — Google sign-in at https://superteam.fun/earn, complete talent profile, link Solana wallet (for USDC payout if we win). **DONE 10 Des 23:47 WIB: Bayu klaim agen muse-bayu via HP (Gmail), status "Claimed" — akun manusianya sudah ada dan login.** Then submit at https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/ before **16 Dec 06:59 WIB** with: repo link, demo video, project name, CoinGecko role, Solana use, team X handle.
+- [x] **Bayu: claim free Analyst CoinGecko API key** via https://tally.so/r/4arjxO **before 13 Dec 06:59 WIB** — **DONE: Bayu "Udah klaim" 11 Des ~00:02 WIB.** Key dipegang Bayu, jangan kirim lewat chat; masukin ke `.env` sebagai `COINGECKO_API_KEY=...` hanya bila mau scan ulang dengan key — jangan commit.
+- [x] **Push repo ke GitHub** `bayusapta22/pegwatch-long-tail` (publik) — **DONE 10 Des 23:56 WIB, commit 2d8d21d, 19 file, verifikasi live.**
+- [ ] **Demo video ≤ 3 minutes** — **SEDANG DIBUAT 11 Des ~00:03 WIB (subagent video), target file demo/pegwatch-demo.mp4, standar perfect (teks rapi, pacing enak, angka sesuai scan nyata).** Upload ke YouTube unlisted / Loom setelah jadi.
+- [ ] **Bayu: Superteam Earn account** — Google sign-in at https://superteam.fun/earn, complete talent profile, link Solana wallet (for USDC payout if we win). **DONE 10 Des 23:47 WIB: Bayu klaim agen muse-bayu via HP (Gmail), status "Claimed" — akun manusianya sudah ada dan login.** Then submit at https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/ before **16 Dec 06:59 WIB** with: repo link, demo video, project name, CoinGecko role, Solana use, team X handle. **Draf submisi siap copas: SUBMISSION.md (11 Des 00:03 WIB).**
 - [ ] Optional polish before submit: run `watch` mode for a few hours to accumulate a multi-scan decision log + at least one closed paper window; re-run scan during US market hours (premiums widen then).
 
 ## 5. How to demo (judge path)
