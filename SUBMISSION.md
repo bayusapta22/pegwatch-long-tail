@@ -3,7 +3,7 @@
 **Listing:** https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/
 **Deadline:** 16 Des 2026, 06:59 WIB (15 Des 23:59 UTC)
 **Repo (publik, live):** https://github.com/bayusapta22/pegwatch-long-tail
-**Video demo (≤3 mnt):** _ISI LINK SETELAH VIDEO JADI — file lokal: ~/workspace/superteam/long-tail/demo/pegwatch-demo.mp4, upload ke YouTube (unlisted) / Loom, lalu tempel link di sini_
+**Video demo (≤3 mnt):** https://youtu.be/KbPueMpqXT0?si=ry7ABftPsoMVkLZO — di-upload Bayu 11 Des 23:05 WIB, TERVERIFIKASI live 23:05 WIB: judul sesuai, kanal The Universal Studio, durasi 2:50, bisa diputar tanpa login
 **Project:** PegWatch — Tokenized-Stock Premium Sentinel for Solana
 **Builder:** Bayu — GitHub bayusapta22
 **Team X handle:** @lisdayantigaho (cek lagi sebelum submit — ini handle X Bayu yang tercatat untuk form whitelist 17 Nov 2026)
@@ -43,8 +43,8 @@ No build step, no pip install, no keys required for the core scan. Python 3.10+,
 ## Checklist submit
 - [x] Analyst key diklaim Bayu (10/11 Des — "Udah klaim")
 - [x] Repo publik di GitHub (10 Des 23:56 WIB, commit 2d8d21d, 19 file)
-- [ ] Video demo ≤3 menit — SEDANG DIBUAT, file: demo/pegwatch-demo.mp4
-- [ ] Upload video ke YouTube unlisted / Loom, tempel link di atas
+- [x] Video demo ≤3 menit — file: demo/pegwatch-demo.mp4, SUDAH di-upload Bayu ke YouTube 11 Des 23:05 WIB: https://youtu.be/KbPueMpqXT0 — TERVERIFIKASI live: judul sesuai, durasi 2:50, bisa diputar
+- [x] Upload video ke YouTube unlisted / Loom, tempel link di atas — link sudah ditempel di atas
 - [x] Akun Superteam Bayu sudah ada + agen muse-bayu sudah di-klaim (10 Des 23:47 WIB)
 - [ ] Profil talent + wallet Solana (untuk payout USDC kalau menang) — cek di akun Bayu
 - [ ] Submit di listing AI Agents sebelum 16 Des 06:59 WIB
